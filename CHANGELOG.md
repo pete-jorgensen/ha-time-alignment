@@ -11,6 +11,10 @@ GitHub releases page with the same notes.
 
 - Weekly Dependabot updates for the GitHub Actions the workflows use.
 
+### Fixed
+
+- The test workflow installs the dependency versions that its Home Assistant release requires, so a new upstream release no longer breaks the tests.
+
 ## [0.1.2] - 2026-11-13
 
 ### Fixed
